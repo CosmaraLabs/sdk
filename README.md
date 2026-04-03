@@ -3,6 +3,8 @@
 **Cosmara** is a community-driven parody token created purely for entertainment purposes.
 No promises, no guarantees — just vibes, memes, and a strong community spirit.
 
+Ca pump.fun : 4YYZPzrnEfPP6f5GAkp2KNBqbdi4GvhHxpXbDpd2pump
+
 ---
 
 ## 🚀 About Cosmara
